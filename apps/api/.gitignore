@@ -1,0 +1,33 @@
+# Build outputs
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo.lock is intentionally tracked (binary application, not a library crate)
+# .sqlx/ is intentionally tracked when using SQLx offline query verification
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Coverage, profiling & logs
+/coverage/
+*.profraw
+*.profdata
+*.lcov
+lcov.info
+tarpaulin-report.*
+cobertura.xml
+flamegraph.svg
+perf.data*
+*.log
+
+# OS & editor scratch files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

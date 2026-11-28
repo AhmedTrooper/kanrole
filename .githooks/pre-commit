@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+set -eu
+
+# Ensure Bun and Cargo are on PATH in non-interactive hook environments
+export PATH="$HOME/.bun/bin:$HOME/.cargo/bin:$PATH"
+
+ROOT_DIR="$(git rev-parse --show-toplevel)"
+cd "$ROOT_DIR"
+
+exec make precommit
