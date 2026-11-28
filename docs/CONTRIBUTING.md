@@ -72,6 +72,7 @@ This runs:
 
 ## Commit & Pull Request Guidelines
 
+- **Branching & PR target**: Contributors are welcome to work on feature or fix branches created from `dev`. Open all pull requests targeting the **`dev`** branch (not `main`) — `dev` is where contributions are merged.
 - Follow [COMMIT_RULES.md](../COMMIT_RULES.md) for commit message formatting and diff review.
 - Keep commits and PRs focused on a single feature or fix.
 - Add automated tests for new behavior and nontrivial bug fixes.

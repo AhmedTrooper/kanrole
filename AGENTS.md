@@ -13,6 +13,13 @@ Read [COMMIT_RULES.md](./COMMIT_RULES.md) before making any commit. When working
   - Strictly use **Bun** (`bun`, `bunx` / `bun x`) for all JavaScript/TypeScript dependencies, scripts, tests, and tooling. Never use `npm`, `npx`, `pnpm`, or `yarn`. Keep `apps/web/bun.lock` tracked.
   - Strictly use **Cargo** (`cargo`) for all Rust backend operations. Keep `apps/api/Cargo.lock` (binary app) and `apps/api/.sqlx/` (when using SQLx offline mode) tracked.
 
+## Git Branching Policy
+
+- **Work directly on `dev` only**: Never create feature branches and never merge branches. All agent development and commits happen directly on the `dev` branch.
+- **Verify the active branch first**: Check `git branch --show-current` before making edits or committing.
+- **Alert if on `main` (or any branch other than `dev`)**: If the user forgot to switch and the repo is checked out on `main` (or any non-`dev` branch), **stop immediately and alert the user**, explicitly stating that agents are forced to work on the `dev` branch only, and wait until the repo is switched to `dev` before proceeding.
+- **Contributors vs. agents**: The no-feature-branch rule applies to agents only. Human contributors may work on feature branches created from `dev` and open pull requests targeting `dev`, where contributions are merged.
+
 ## Repository Layout & Architecture
 
 Keep the codebase feature-based, predictable, and modular with small, single-responsibility files.
